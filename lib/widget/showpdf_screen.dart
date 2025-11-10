@@ -94,7 +94,7 @@ class _PrivateShowPdfScreen extends State<ShowPdfScreen> {
             isReally = true;
           });
         },
-        onError: (error) {
+        onError: (error) { // xin chào
           setState(() {
             errorMessage = error.toString();
           });
