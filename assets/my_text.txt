@@ -1,0 +1,6 @@
+Đây là file text mẫu cho Flutter.
+Dòng 1: Xin chào từ Grok!
+Dòng 2: Bạn có thể thêm nhiều dòng hơn.
+Dòng 3: Sử dụng để test loadText() trong code.
+
+Kết thúc file.
